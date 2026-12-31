@@ -55,20 +55,20 @@ toml             = "1.1"
 tokio        = { version = "1.52.3", features = ["rt-multi-thread", "macros", "time", "sync", "process", "fs"] }
 reqwest      = { version = "0.13.4", features = ["json", "stream", "native-tls", "gzip"], default-features = false }
 futures-util = "0.3.32"
-scraper      = "0.27.0"
+scraper      = "0.29.0"
 
 # --- System, Hardware & Low Level ---
-sysinfo      = "0.39.3"
-nvml-wrapper = "0.12.1" # NVIDIA Management Library
+sysinfo      = "0.40.5"
+nvml-wrapper = "0.13.0" # NVIDIA Management Library
 wmi          = "0.18.4" # Windows Management Instrumentation
 machine-uid  = "0.6.0"  # Hardware ID generation
-dirs         = "6.0.0"
+dirs         = "7.0.0"
 once_cell    = "1.21.4"
 thiserror    = "2.0.18"
 num_cpus     = "1.17.0"
 sys-locale   = "0.3.2"
 
-windows-sys = { version = "0.61.2", features = [
+windows-sys = { version = "0.101.0", features = [
     "Win32_System_JobObjects",
     "Win32_System_Threading",
     "Win32_Foundation",
@@ -80,7 +80,7 @@ windows-sys = { version = "0.61.2", features = [
 aes-gcm = "0.11.0"
 sha2    = "0.11.0"
 rand    = "0.10.1"
-base64  = "0.22.1"
+base64  = "0.23.1"
 hex     = "0.4.3"
 
 # --- AI & Logic Utilities ---
@@ -89,7 +89,7 @@ tracing = "0.1.44"
 tracing-subscriber = { version = "0.3.23", features = ["env-filter", "json", "time"] }
 tracing-appender = "0.2.5"
 chrono      = { version = "0.4.44", features = ["serde"] }
-zip         = "8.6.0"
+zip         = "9.0.3"
 tempfile    = "3.27.0"
 log         = "0.4.30"
 # env_logger = "0.11.8" - Replaced by tracing
@@ -99,14 +99,14 @@ bitflags = { version = "2.11.1", features = ["serde"] }
 async-trait = "0.1.89"
 flate2 = "1.1.9"
 tar = "0.4.46"
-sevenz-rust2 = "0.21.0"
-notify = "8.2.0"
+sevenz-rust2 = "0.26.0"
+notify = "9.0.1"
 
 [target.'cfg(unix)'.dependencies]
 libc = "0.2.178"
 
 [target.'cfg(windows)'.dependencies]
-windows = { version = "0.62.2", features = [
+windows = { version = "0.101.0", features = [
     "Foundation",
     "Globalization",
     "Media_SpeechRecognition",
@@ -118,7 +118,7 @@ windows = { version = "0.62.2", features = [
     "Win32_UI_Shell",
     "Win32_UI_WindowsAndMessaging"
 ] }
-windows-future = "0.3.2"
+windows-future = "0.101.0"
 
 # --- Build Time ---
 [build-dependencies]
